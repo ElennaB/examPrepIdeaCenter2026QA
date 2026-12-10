@@ -1,0 +1,14 @@
+﻿using System;
+using System.Text.Json.Serialization;
+
+namespace IdeaCenterExamPrep2026.DTO
+{
+	public class AuthenticationDTO
+	{
+		[JsonPropertyName("accessToken")]
+
+		public string? AccessToken { get; set; }
+	}
+}
+
+//eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJzdWIiOiJKd3RTZXJ2aWNlQWNjZXNzVG9rZW4iLCJqdGkiOiI1YTUzODYwMC0yMzVjLTQ3MTEtYjQ4YS1lM2MxYzczMDAxN2YiLCJpYXQiOiIxMi8xMC8yMDI2IDE0OjQzOjAwIiwiVXNlcklkIjoiMjNiZTRiYzQtOGNkYS00OWMyLWZjMDItMDhkZjU2OThkNzkxIiwiRW1haWwiOiJlbGVuYTEyQGFidi5iZyIsIlVzZXJOYW1lIjoiZWxlbmFhYWEiLCJleHAiOjE3OTY5MzUzODAsImlzcyI6IklkZWFDZW50ZXJfQXBwX1NvZnRVbmkiLCJhdWQiOiJJZGVhQ2VudGVyX1dlYkFQSV9Tb2Z0VW5pIn0.VVGiNGPWU0XfdkfEmzZ-cmQYgV1f0iO7bFqqeFIaUTc
