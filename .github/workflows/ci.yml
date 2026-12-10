@@ -19,10 +19,10 @@ jobs:
           dotnet-version: 8.0.x
 
       - name: Restore packages
-        run: dotnet restore IdeaCenterExamPrep2026/IdeaCenterExamPrep2026.sln
+        run: dotnet restore examPrepIdeaCenter2026QA.sln
 
       - name: Build solution
-        run: dotnet build IdeaCenterExamPrep2026/IdeaCenterExamPrep2026.sln --configuration Release --no-restore
+        run: dotnet build examPrepIdeaCenter2026QA.sln --configuration Release --no-restore
 
       - name: Run all tests
-        run: dotnet test IdeaCenterExamPrep2026/IdeaCenterExamPrep2026.sln --configuration Release --no-build --no-restore
+        run: dotnet test examPrepIdeaCenter2026QA.sln --configuration Release --no-build --no-restore
